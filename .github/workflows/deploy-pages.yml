@@ -1,8 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Desactive : l'application est deployee sur Firebase Hosting (voir firebase.json).
+# Ne se lance plus a chaque push ; reste lancable a la main depuis l'onglet Actions.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
