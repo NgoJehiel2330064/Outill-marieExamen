@@ -62,7 +62,7 @@ PARTIE 2 - BILLETS FIREBASE ET SUPABASE (avec IA, 6 points chacun)
     Code : src/firebase/app.ts
     Capture d'ecran demandee : l'utilisateur de test dans la console.
     Fait : Email/Password active dans la console ; getFirebaseAuth() = getAuth(app), singleton.
-    Capture : non jointe - fonctionnement verifiable dans l'app deployee.
+    Capture : screenshots/billet23.png
 
 [X] Billet 24 - Permettre a l'utilisateur de creer un compte.
     Code : src/services/auth.ts
